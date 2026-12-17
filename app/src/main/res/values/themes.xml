@@ -1,9 +1,29 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.OpenEndedHigh" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <!-- Base Material 3 Green & Gold Theme for GharKharch -->
+    <style name="Base.Theme.GharKharch" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/green_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_green_container</item>
+
+        <item name="colorSecondary">@color/gold_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/gold_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_gold_container</item>
+
+        <item name="android:colorBackground">@color/surface_bg</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/divider_color</item>
     </style>
 
-    <style name="Theme.OpenEndedHigh" parent="Base.Theme.OpenEndedHigh" />
+    <style name="Theme.GharKharch" parent="Base.Theme.GharKharch" />
+
+    <!-- Android 12+ SplashScreen API Theme -->
+    <style name="Theme.GharKharch.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/green_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.GharKharch</item>
+    </style>
 </resources>

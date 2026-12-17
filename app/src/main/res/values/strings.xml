@@ -1,3 +1,114 @@
 <resources>
-    <string name="app_name">openEndedHigh</string>
+    <string name="app_name">GharKharch</string>
+    <string name="app_tagline">Track family remittances &amp; household spending</string>
+    <string name="record_only_notice">Record-keeping only — no real money is transferred.</string>
+
+    <!-- Role Screen -->
+    <string name="role_title">Welcome to GharKharch</string>
+    <string name="role_subtitle">Choose who is using the app on this phone. Both roles share the same records.</string>
+    <string name="role_sender">Sender</string>
+    <string name="role_sender_desc">Working abroad (Saudi Arabia) &amp; sending SAR</string>
+    <string name="role_family">Family Member</string>
+    <string name="role_family_desc">Managing household expenses in Pakistan (PKR)</string>
+    <string name="name_hint">Your Name (e.g., Umar or Ammi)</string>
+    <string name="continue_btn">Continue to Dashboard</string>
+    <string name="error_select_role">Please select Sender or Family Member</string>
+    <string name="error_enter_name">Please enter your name</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">GharKharch</string>
+    <string name="switch_role">Switch Role</string>
+    <string name="sar_to_pkr_rate">SAR to PKR Rate</string>
+    <string name="default_rate_hint">1 SAR = 74.50 PKR</string>
+    <string name="tap_to_edit_rate">Tap to edit</string>
+    <string name="edit_rate_title">Update Reference SAR → PKR Rate</string>
+    <string name="total_sent">Total Sent</string>
+    <string name="total_spent">Total Spent</string>
+    <string name="remaining_balance">Remaining Balance</string>
+    <string name="budget_used_label">Budget Used</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="btn_add_transfer">Add Transfer</string>
+    <string name="btn_add_expense">Add Expense</string>
+    <string name="btn_history">History</string>
+    <string name="btn_compare">Compare Services</string>
+    <string name="btn_reports">Reports &amp; Charts</string>
+
+    <!-- Add / Edit Transfer Screen -->
+    <string name="title_add_transfer">Add Transfer</string>
+    <string name="title_edit_transfer">Edit Transfer</string>
+    <string name="hint_recipient">Recipient Name (e.g., Ammi, Father)</string>
+    <string name="hint_service">Remittance Service</string>
+    <string name="hint_date">Date</string>
+    <string name="hint_sar_amount">Amount Sent (SAR)</string>
+    <string name="hint_fee_sar">Transfer Fee (SAR)</string>
+    <string name="hint_exchange_rate">Exchange Rate (1 SAR in PKR)</string>
+    <string name="label_calculated_pkr">Calculated PKR Received (after fee)</string>
+    <string name="hint_note_optional">Note (Optional)</string>
+    <string name="btn_save_transfer">Save Transfer</string>
+    <string name="btn_update_transfer">Update Transfer</string>
+    <string name="confirm_save_transfer_title">Confirm Transfer Record</string>
+    <string name="transfer_saved_msg">Transfer recorded! (Record-keeping only)</string>
+    <string name="transfer_updated_msg">Transfer updated!</string>
+
+    <!-- Add / Edit Expense Screen -->
+    <string name="title_add_expense">Add Expense</string>
+    <string name="title_edit_expense">Edit Expense</string>
+    <string name="hint_pkr_amount">Amount Spent (PKR)</string>
+    <string name="hint_category">Expense Category</string>
+    <string name="hint_place">Place / Shop (e.g., Imtiaz, LESCO)</string>
+    <string name="btn_save_expense">Save Expense</string>
+    <string name="btn_update_expense">Update Expense</string>
+    <string name="confirm_save_expense_title">Confirm Expense Record</string>
+    <string name="expense_saved_msg">Expense recorded!</string>
+    <string name="expense_updated_msg">Expense updated!</string>
+
+    <!-- Common Actions & Validation -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_required">This field is required</string>
+    <string name="error_positive_amount">Enter a valid amount greater than 0</string>
+    <string name="error_non_negative_fee">Fee cannot be negative</string>
+    <string name="error_fee_exceeds_amount">Fee must be less than SAR amount</string>
+
+    <!-- History Screen -->
+    <string name="title_history">Transfer &amp; Expense History</string>
+    <string name="hint_filter_month">Filter by Month</string>
+    <string name="all_months">All Months</string>
+    <string name="chip_all">All</string>
+    <string name="chip_transfers">Transfers</string>
+    <string name="chip_expenses">Expenses</string>
+    <string name="history_tip">Tap an item for details • Swipe left or right to delete</string>
+    <string name="history_empty">No records found for this filter yet.</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+    <string name="undo">Undo</string>
+    <string name="transfer_deleted_msg">Transfer deleted</string>
+    <string name="expense_deleted_msg">Expense deleted</string>
+    <string name="confirm_delete_title">Delete Record?</string>
+    <string name="confirm_delete_msg">Are you sure you want to delete this record?</string>
+
+    <!-- Compare Services Screen -->
+    <string name="title_compare">Compare Services</string>
+    <string name="compare_sample_banner">Sample Data (Editable): Rates and fees below are sample values for comparison. Tap any service to edit.</string>
+    <string name="hint_compare_sar">Enter Amount to Send (SAR)</string>
+    <string name="reset_defaults">Reset Defaults</string>
+    <string name="best_value">Best Value</string>
+    <string name="edit_service_rate_title">Edit Sample Rate &amp; Fee</string>
+    <string name="sample_rates_reset_msg">Sample rates reset to defaults</string>
+
+    <!-- Notifications -->
+    <string name="btn_test_reminder">Test Monthly Reminder (WorkManager)</string>
+    <string name="notification_permission_denied">Notification permission denied. Alerts will not appear in the status bar.</string>
+    <string name="monthly_reminder_triggered">Monthly reminder scheduled via WorkManager!</string>
+
+    <!-- Reports & Charts Screen -->
+    <string name="title_reports">Reports &amp; Charts</string>
+    <string name="most_savings_month">Most Savings Month</string>
+    <string name="top_spending_place">Top Spending Place</string>
+    <string name="no_data_yet">No data yet</string>
+    <string name="chart_category_title">Expenses by Category (PKR)</string>
+    <string name="chart_monthly_title">Monthly Sent vs. Spent (PKR)</string>
+    <string name="chart_no_expenses">Add some expenses to see the category pie chart.</string>
+    <string name="chart_no_monthly">Add transfers or expenses to see the monthly comparison chart.</string>
 </resources>

@@ -30,9 +30,18 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+    buildFeatures {
+        viewBinding = true
+    }
 }
 
 dependencies {
+    implementation(libs.core.ktx)
+    implementation(libs.core.splashscreen)
+    implementation(libs.gson)
+    implementation(libs.recyclerview)
+    implementation(libs.work.runtime.ktx)
+    implementation(libs.mpandroidchart)
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
